@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "bootstrap": "^5.3.7",
+    "jwt-decode": "^4.0.0",
+    "vue-router": "^4.5.1"
+  }
+}

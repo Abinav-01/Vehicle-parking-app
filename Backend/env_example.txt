@@ -1,0 +1,18 @@
+# Flask Configuration
+SECRET_KEY=your_secret_key_here
+
+# Database Configuration
+SQLALCHEMY_DATABASE_URI=sqlite:///parking.db
+
+# Celery Configuration
+CELERY_BROKER_URL=redis://localhost:6379/0
+CELERY_RESULT_BACKEND=redis://localhost:6379/0
+
+# Email Configuration (for Gmail)
+MAIL_SERVER=smtp.gmail.com
+MAIL_PORT=587
+MAIL_USE_TLS=True
+MAIL_USERNAME=abinavsankar01@gmail.com
+MAIL_PASSWORD=uklv dyro huiq zuyy
+
+# Email-only configuration (Google Chat webhooks removed)
